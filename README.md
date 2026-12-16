@@ -17,9 +17,3 @@ ls: permission denied
 $ uptime family
 2 kids, 1 wife, 0 downtime tolerance, no documentation
 </pre>
-
-<p align="center">
-  <a href="https://linkedin.com/in/bugrider"><img src="https://img.shields.io/badge/linkedin-bugrider-e0334a?style=flat-square&labelColor=151b23" alt="LinkedIn: bugrider"></a>
-  &nbsp;
-  <a href="mailto:void@syntaxerror.is"><img src="https://img.shields.io/badge/mail-void%40syntaxerror.is-e0334a?style=flat-square&labelColor=151b23" alt="Mail: void@syntaxerror.is"></a>
-</p>
